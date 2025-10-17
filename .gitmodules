@@ -1,0 +1,4 @@
+[submodule "custom/onlyoffice_connector"]
+	path = custom/onlyoffice_connector
+	url = git@github.com:much-gerganahristova/onlyoffice_odoo.git
+	branch = 18.0
